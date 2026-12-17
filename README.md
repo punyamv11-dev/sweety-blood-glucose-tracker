@@ -102,4 +102,4 @@ Reading and report routes use `Authorization: Bearer <token>`. PostgreSQL enforc
 - The month-to-date range ends on the selected date. Monthly means the full calendar month before the selected date’s month.
 - The development setup uses the local `postgres` database account to keep first-time setup simple. For a public deployment, use a separate least-privilege database account, secure HTTP-only cookies, rate limits, migrations, and HTTPS.
 - Automated tests cover reading input validation, duplicate-slot messages, and chatbot command parsing. More time could add API integration tests and React form tests.
-- Before submission, capture screenshots or a 2–3 minute screen recording while the app is running, push this project to a public GitHub repository with several commits, then email the repository link and screenshots/recording to the Kenpath hiring thread.
+ 
