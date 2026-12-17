@@ -15,7 +15,7 @@ Sweety is a full-stack web app for a person with diabetes to record up to four g
 
 ## Requirements
 
-- Windows 10 or 11 (the steps below use PowerShell and pgAdmin)
+- Windows (the steps below use PowerShell and pgAdmin)
 - Node.js 20 or later, with npm
 - PostgreSQL 14 or later (the current development machine is connected to PostgreSQL 15)
 - Internet access for `npm install` and the Google Fonts loaded by the page
